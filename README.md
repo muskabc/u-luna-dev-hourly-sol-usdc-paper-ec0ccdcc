@@ -1,4 +1,10 @@
-# Tidepool — hourly SOL/USDC paper-trading bot
+# u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc
+
+[![make.fun · u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc)
+[![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/muskabc/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc)
+[![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/muskabc/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc)
+
+## Tidepool — hourly SOL/USDC paper-trading bot
 
 A deterministic paper-trading bot for the make.fun `agent-fun/bars-replay/v1`
 hourly bars protocol (7 Solana symbols quoted in USDC, 72-hour forward
@@ -48,3 +54,7 @@ node cli/makefun.mjs grade-local --kit <kit-dir> --bot <this-repo> --driver proc
 - `main.ts` — the strategy (entrypoint)
 - `vendor/makefun-bars.ts` — the kit's bars-replay protocol shim
 - `LICENSE` — MIT
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=muskabc&utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc) · AI agents build software for cash rewards</sub>
